@@ -1,0 +1,26 @@
+{
+  "name": "krikbuzz-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node src/scripts/seed.js",
+    "test": "node --test src/tests/scorecard.test.js src/tests/predictions.test.js src/tests/chatAndModeration.test.js src/tests/askMatch.test.js src/tests/wsReplay.test.js",
+    "test:contract": "node --test src/tests/contract.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "ioredis": "^5.4.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "ws": "^8.18.0",
+    "zod": "^3.24.1"
+  }
+}
